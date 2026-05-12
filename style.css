@@ -1,0 +1,11 @@
+.user-list {
+    border-collapse: collapse;
+}
+
+.user-list,th,td {
+    border: 1px solid black;
+}
+
+th,td {
+    padding: 10px;
+}
